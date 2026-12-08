@@ -15,7 +15,8 @@
       "build": 27,
       "runId": 48189792659,
       "expires": "2026-12-15T23:48:34Z",
-      "notes": "APK de pruebas compilado y certificado verificado. Corrección de estilos al regresar con Atrás de Android y Volver. Descarga privada en GitHub."
+      "notes": "APK de pruebas compilado y certificado verificado. Corrección de estilos al regresar con Atrás de Android y Volver. Descarga privada en GitHub.",
+      "artifactId": 16229948221
     }
   }
 }
