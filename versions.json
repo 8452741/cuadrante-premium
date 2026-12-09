@@ -12,11 +12,12 @@
     },
     "androidTest": {
       "version": "1.2.0",
-      "build": 30,
-      "runId": 48196500799,
-      "artifactId": 16233859651,
-      "expires": "2026-12-15T23:31:55.298261+00:00",
-      "notes": "APK de pruebas compilado y certificado verificado. Descarga privada en GitHub."
+      "build": 31,
+      "runId": 48196536078,
+      "artifactId": 16234531840,
+      "directApk": true,
+      "expires": "2026-12-15T23:33:02.081676+00:00",
+      "notes": "APK de pruebas compilado y certificado verificado. APK individual disponible en Releases privadas de GitHub."
     }
   }
 }
