@@ -12,11 +12,11 @@
     },
     "androidTest": {
       "version": "1.2.0",
-      "build": 27,
-      "runId": 48189792659,
-      "expires": "2026-12-15T23:48:34Z",
-      "notes": "APK de pruebas compilado y certificado verificado. Corrección de estilos al regresar con Atrás de Android y Volver. Descarga privada en GitHub.",
-      "artifactId": 16229948221
+      "build": 28,
+      "runId": 48191699060,
+      "artifactId": 16232148327,
+      "expires": "2026-12-15T23:15:33.371157+00:00",
+      "notes": "APK de pruebas compilado y certificado verificado. Descarga privada en GitHub."
     }
   }
 }
