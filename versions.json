@@ -11,12 +11,12 @@
       "notes": "Versión 1.1.0. Ediciones instalable y portátil."
     },
     "androidTest": {
-      "version": "0.2",
-      "build": 42,
-      "runId": 48217123549,
-      "artifactId": 16243746766,
+      "version": "0.3",
+      "build": 43,
+      "runId": 48217637414,
+      "artifactId": 16242924023,
       "directApk": true,
-      "expires": "2026-12-16T01:59:55.110691+00:00",
+      "expires": "2026-12-16T02:04:32.656598+00:00",
       "notes": "APK de pruebas compilado y certificado verificado. APK individual disponible en Releases privadas de GitHub."
     }
   }
